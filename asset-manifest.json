@@ -1,0 +1,27 @@
+{
+  "files": {
+    "main.css": "/yummy-restaurant-website/static/css/main.8faa3c9f.css",
+    "main.js": "/yummy-restaurant-website/static/js/main.69cdbfe9.js",
+    "static/media/stats-bg.jpg": "/yummy-restaurant-website/static/media/stats-bg.80e2264dc486d45b803e.jpg",
+    "static/media/hero-img.png": "/yummy-restaurant-website/static/media/hero-img.c2d55dfac66bc8e9a970.png",
+    "static/media/menu-item-1.png": "/yummy-restaurant-website/static/media/menu-item-1.c2d55dfac66bc8e9a970.png",
+    "static/media/bootstrap-icons.woff?": "/yummy-restaurant-website/static/media/bootstrap-icons.1295669cd4e305c97f2c.woff",
+    "static/media/menu-item-2.png": "/yummy-restaurant-website/static/media/menu-item-2.cb0f07eb72252071866d.png",
+    "static/media/menu-item-3.png": "/yummy-restaurant-website/static/media/menu-item-3.ac4d732dc1bea2fb0ed2.png",
+    "static/media/about-2.jpg": "/yummy-restaurant-website/static/media/about-2.14937b5ba83cf6704df2.jpg",
+    "static/media/menu-item-4.png": "/yummy-restaurant-website/static/media/menu-item-4.237c791344980563c969.png",
+    "static/media/reservation.jpg": "/yummy-restaurant-website/static/media/reservation.decd3463f3ea65f52bb9.jpg",
+    "static/media/bootstrap-icons.woff2?": "/yummy-restaurant-website/static/media/bootstrap-icons.92ea18a81d737146ff04.woff2",
+    "static/media/menu-item-6.png": "/yummy-restaurant-website/static/media/menu-item-6.c2e0fe5a862742abd382.png",
+    "static/media/about.jpg": "/yummy-restaurant-website/static/media/about.a547d8e78393bae9e926.jpg",
+    "static/media/menu-item-5.png": "/yummy-restaurant-website/static/media/menu-item-5.dcfe20244e7538076d5c.png",
+    "index.html": "/yummy-restaurant-website/index.html",
+    "static/media/team-shape.svg": "/yummy-restaurant-website/static/media/team-shape.e26361c94cfb4a70b998.svg",
+    "main.8faa3c9f.css.map": "/yummy-restaurant-website/static/css/main.8faa3c9f.css.map",
+    "main.69cdbfe9.js.map": "/yummy-restaurant-website/static/js/main.69cdbfe9.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.8faa3c9f.css",
+    "static/js/main.69cdbfe9.js"
+  ]
+}
