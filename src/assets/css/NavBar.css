@@ -1,0 +1,19 @@
+body.dark-mode {
+    background: #121212;
+    color: white;
+}
+
+body.dark-mode .header {
+    background: #1e1e1e;
+}
+
+body.dark-mode .section {
+    background: #121212;
+    color: white;
+}
+
+body.dark-mode .menu-item,
+body.dark-mode .info-item {
+    background: #222;
+    color: white;
+}
